@@ -8,7 +8,7 @@ export const giftContent = {
       "Evaluación urgente: inteligencia, perseverancia y muchísimo amor para Valeria.",
   },
   report: {
-    institution: "Centro de evaluación emocional ‘Te quiero mucho’",
+    institution: "Centro de evaluación emocional",
     title: "Informe psicológico",
     recordLabel: "N.° de historia",
     recordNumber: "001",
