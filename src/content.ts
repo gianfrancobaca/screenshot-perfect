@@ -38,7 +38,7 @@ export const giftContent = {
     recommendations: [
       "Tomar agua y dormir bien.",
       "Recordar lo capaz que es, y sus sorprendentes notas.",
-      "Leer la carta adjunta antes de cada evaluación o entrega, JAJAJA.",
+      "Leer la carta adjunta antes de cada evaluación o entrega.",
     ],
     stamp: "Aprobado",
     signature: "Lic. Gianfranco",
