@@ -18,7 +18,7 @@ export const giftContent = {
     facts: [
       { label: "Evaluada", value: "Valeria" },
       { label: "Ocupación", value: "futura psicóloga" },
-      { label: "Evaluador", value: "su enamorado" },
+      { label: "Evaluador", value: "Gianibooy" },
       { label: "Motivo", value: "semana de finales" },
     ],
     reasonTitle: "Motivo de consulta",
