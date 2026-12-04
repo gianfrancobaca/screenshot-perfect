@@ -4,10 +4,10 @@ import { Heart, Mail } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { giftContent, letterText } from "@/content";
-import filledHeartAsset from "@/assets/heart-filled.png.asset.json";
-import outlineHeartAsset from "@/assets/heart-outline.png.asset.json";
-import snoopyAsset from "@/assets/snoopy-hearts.png.asset.json";
-import monkeyAsset from "@/assets/curious-george-heart.png.asset.json";
+import filledHeartAsset from "@/assets/heart-filled.png";
+import outlineHeartAsset from "@/assets/heart-outline.png";
+import snoopyAsset from "@/assets/snoopy-hearts.png";
+import monkeyAsset from "@/assets/curious-george-heart.png";
 
 const letterDecorations = [
   { className: "letter-decoration--one", kind: "filled" },
@@ -395,7 +395,7 @@ function LetterPage({
             key={decoration.className}
             className={`letter-decoration ${decoration.className}`}
             style={{ "--decoration-size": `${18 + (index % 3) * 4}px` } as CSSProperties}
-            src={decoration.kind === "filled" ? filledHeartAsset.url : outlineHeartAsset.url}
+            src={decoration.kind === "filled" ? filledHeartAsset : outlineHeartAsset}
             alt=""
             aria-hidden="true"
           />
@@ -403,7 +403,7 @@ function LetterPage({
 
         <StickerButton
           label={letter.stickers.monkey}
-          src={monkeyAsset.url}
+          src={monkeyAsset}
           position="top"
           placed={letterComplete}
           active={isMonkeyActive}
@@ -418,11 +418,11 @@ function LetterPage({
           <footer className="letter-footer">
             <div className="letter-signature">
               <span className="letter-signature__text">{letter.signature}</span>
-              <img className="letter-signature__heart" src={outlineHeartAsset.url} alt={letter.stickers.outlineHeart} />
+              <img className="letter-signature__heart" src={outlineHeartAsset} alt={letter.stickers.outlineHeart} />
             </div>
             <StickerButton
               label={letter.stickers.snoopy}
-              src={snoopyAsset.url}
+              src={snoopyAsset}
               position="bottom"
               placed={letterComplete}
               active={isSnoopyActive}
