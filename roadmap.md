@@ -1,0 +1,4 @@
+- [x] Store Spanish copy in one configuration file and update page metadata, favicon, and design tokens.
+- [x] Personalize the report with Valeria's name.
+- [x] Build the mobile-first report, envelope transition, and handwritten letter using the four uploaded images.
+- [x] Verify the full flow at mobile and desktop sizes, run relevant checks, and commit the changes.
